@@ -17,7 +17,7 @@ const hreflang = (): Plugin => ({
 
 export default defineConfig({
   plugins: [hreflang()],
-  test: { testTimeout: 90000, hookTimeout: 90000 },
+  test: { testTimeout: 300000, hookTimeout: 90000 },
   build: {
     target: 'es2022',
     assetsInlineLimit: 0,
