@@ -9,7 +9,7 @@ Every level has two steps:
 1. **Rómpelo 💥:** you get working code and a challenge to break it in a specific way. The real C error (a GCC error, or a memory bug like a buffer overflow or use-after-free caught by AddressSanitizer/UBSan) is caught and explained "de colega a colega", with the raw message next to it.
 2. **Arréglalo 🔧:** you fix it and hit a goal that is checked automatically (a hidden C statement runs after your `main` and can call your functions).
 
-Levels: `println`, `val` vs `var`, Int vs Double, string templates, null safety (`?.`, `?:`), `when`, loops with ranges and `downTo`, `listOf` vs `mutableListOf`, functions with default values, maps, `toIntOrNull`, classes with `private`, and the final project **the hero's shop** (data class, `require`, `vararg`).
+Levels: `printf`, `int` and `%d`, `float` vs integer division and `const`, strings and `#include`, `if`/`else if`, `for` loops, arrays (out of bounds caught by UBSan), functions, pointers and `NULL`, buffer overflow (`strcpy` vs `snprintf`), `malloc`/`free` and use-after-free, memory leaks, and a final project: a hero's shop with a `struct` and a total function.
 
 ## How it works
 
