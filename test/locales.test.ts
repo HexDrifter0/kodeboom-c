@@ -60,7 +60,7 @@ for (const { id } of LOCALES) {
           const rw = await runLevel(l, tok(wrong), 'fix');
           expect(l.fixIt.pass(rw, tok(wrong)), `${id} ${l.id} wrong`).toBe(false);
         }
-      }, 60_000);
+      }, 300_000);
     }
     afterAll(() => setCodeMap({}));
   });

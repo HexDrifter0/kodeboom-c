@@ -5,10 +5,11 @@ import type { Level } from '../src/levels';
 const runner = new Runner();
 
 export async function runC(code: string, check?: string): Promise<RunResult> {
-  for (let i = 0; i < 3; i++) {
+  // Compiler Explorer answers HTTP 429 when CI runs too fast: back off and retry.
+  for (let i = 1; i <= 6; i++) {
     const r = await runner.run({ code, check });
     if (r.error?.name !== 'Server') return r;
-    await new Promise((res) => setTimeout(res, 3000));
+    await new Promise((res) => setTimeout(res, 8000 * i));
   }
   return runner.run({ code, check });
 }
